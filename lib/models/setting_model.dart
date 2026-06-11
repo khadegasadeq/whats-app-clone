@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class SettingModel extends ChangeNotifier {
-  String _name = "Anas";
+  String _name = "Khadega Sadeq";
   String _imagePath = "assets/images/image_1.jpg";
 
   String getName() {

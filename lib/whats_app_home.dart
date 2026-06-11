@@ -12,6 +12,7 @@ import 'package:whats_app_clone/screens/recents_screen.dart';
 import 'package:whats_app_clone/screens/setting_screen.dart';
 import 'package:whats_app_clone/test_widget.dart';
 
+
 class WhatsAppHome extends StatefulWidget {
   const WhatsAppHome({super.key});
 
@@ -22,25 +23,25 @@ class WhatsAppHome extends StatefulWidget {
 class _WhatsAppHomeState extends State<WhatsAppHome> {
   List<ChatDataModel> chatList = [
     ChatDataModel(
-        name: "Ahmed",
+        name: "Rawan",
         imagePath: "assets/images/image_1.jpg",
         time: "2:30",
         lastMessage: "Hi How  are you?",
         mssgCount: 3),
     ChatDataModel(
-        name: "Saeed",
+        name: "Raghad",
         imagePath: "assets/images/image_2.jpg",
         time: "3:30",
         lastMessage: "Hi How  are you?",
         mssgCount: 2),
     ChatDataModel(
-        name: "ALi",
+        name: "Ansam",
         imagePath: "assets/images/image_3.jpg",
         time: "1:30",
         lastMessage: "Hi How  are you?",
         mssgCount: 20),
     ChatDataModel(
-        name: "Khalid",
+        name: "Rafa",
         imagePath: "assets/images/image_4.jpg",
         time: "3:50",
         lastMessage: "Hi How  are you?",
